@@ -1,0 +1,5 @@
+{
+  "name": "Lampa_radar_magnet",
+  "build": { "libArchive": false },
+  "dependencies": {}
+}
