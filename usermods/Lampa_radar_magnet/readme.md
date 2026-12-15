@@ -7,6 +7,8 @@ Usermod for a school project lamp: ESP32 DevKit V1 + SK6812 RGBW strip (60 LEDs)
 - **Reed contact (GPIO14 to GND, internal pull-up):** every time the magnet is brought to the contact, the lamp toggles on/off.
 - **Radar RCWL-0516 (OUT to GPIO27):** when the lamp is off and the radar detects motion, the lamp turns on. A lamp turned on by the radar turns itself off after `casZhasnutiMin` minutes (default 5) without motion. A lamp turned on by hand (magnet or web UI) is never turned off by the radar.
 
+- **Boost effect:** a new effect "Boost" in the effect list lights every other LED with the first segment colour (set white and 100 % brightness). With 60 LEDs only 30 are lit, about 1.8 A at full white.
+
 All values can be changed in WLED under *Config → Usermods → LampaRadarMagnet* (`pinRadar`, `pinMagnet`, `radarZapina`, `casZhasnutiMin`).
 
 ## Wiring
